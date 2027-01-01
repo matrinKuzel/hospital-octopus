@@ -1,0 +1,102 @@
+{
+  "hospital": "Ukázkové nemocniční oddělení",
+  "start_date": "2027-01-04",
+  "days": 7,
+  "processes": 2,
+  "PEN_GUINE_MODE": "LIMIT",
+  "limit": 10,
+  "timeout_seconds": 30,
+  "shifts": [
+    {
+      "id": "day",
+      "name": "Denní služba",
+      "kind": "day",
+      "start": "07:00",
+      "end": "19:00",
+      "required": 1,
+      "min_skills": {}
+    },
+    {
+      "id": "night",
+      "name": "Noční služba",
+      "kind": "night",
+      "start": "19:00",
+      "end": "07:00",
+      "required": 1,
+      "min_skills": {}
+    }
+  ],
+  "doctors": [
+    {
+      "id": "adam",
+      "name": "Adam",
+      "skills": [
+        "chirurgie"
+      ],
+      "unavailable_dates": [],
+      "unavailable_weekdays": [],
+      "available_shift_kinds": [
+        "day",
+        "night"
+      ],
+      "min_shifts": 0,
+      "max_shifts": 7,
+      "preferred_shift_kinds": [
+        "day"
+      ]
+    },
+    {
+      "id": "barbora",
+      "name": "Barbora",
+      "skills": [
+        "chirurgie"
+      ],
+      "unavailable_dates": [],
+      "unavailable_weekdays": [],
+      "available_shift_kinds": [
+        "day",
+        "night"
+      ],
+      "min_shifts": 0,
+      "max_shifts": 7,
+      "preferred_shift_kinds": [
+        "night"
+      ]
+    },
+    {
+      "id": "cyril",
+      "name": "Cyril",
+      "skills": [
+        "chirurgie"
+      ],
+      "unavailable_dates": [],
+      "unavailable_weekdays": [],
+      "available_shift_kinds": [
+        "night"
+      ],
+      "min_shifts": 0,
+      "max_shifts": 7,
+      "preferred_shift_kinds": [
+        "night"
+      ]
+    },
+    {
+      "id": "david",
+      "name": "David",
+      "skills": [],
+      "unavailable_dates": [],
+      "unavailable_weekdays": [],
+      "available_shift_kinds": [
+        "day",
+        "night"
+      ],
+      "min_shifts": 2,
+      "max_shifts": 6,
+      "preferred_shift_kinds": []
+    }
+  ],
+  "rules": {
+    "max_one_shift_per_day": true,
+    "rest_after_night": true
+  }
+}
